@@ -4,7 +4,7 @@ Awesome Catalunya es una lista gratuita y de código abierto, y la mantiene una 
 
 ## Alojamiento y almacenamiento
 
-**Publicidad.** Los siguientes enlaces de alojamiento y almacenamiento son enlaces de afiliación o referidos. Si te registras a través de ellos, el autor puede recibir una comisión y en varios casos obtienes un descuento o crédito inicial.
+**Nota.** Los siguientes enlaces de alojamiento y almacenamiento son enlaces de afiliación o referidos. Si te registras a través de ellos, el autor puede recibir una comisión y en varios casos obtienes un descuento o crédito inicial.
 
 - **Hasta un 20 % de descuento** (código `ZETQINFOOMAB`) en [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB), en suscripciones VPS de 12 meses o más: un VPS Linux preparado para Docker.
 - **20 $ de crédito** en [Railway](https://railway.com?referralCode=QfZlHJ) al pasar a un plan de pago, para desplegar proyectos Git y Docker.
