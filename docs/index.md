@@ -57,3 +57,7 @@ hide:
 - La integración continua comprueba el formato, el orden alfabético y las insignias en cada cambio ([awesome-lint-extra](https://github.com/GeiserX/awesome-lint-extra)). Cada mes se revisan los enlaces rotos que encuentra lychee y cada trimestre se buscan repos recién archivados. La guía de los mantenedores es [MAINTENANCE.md](https://github.com/GeiserX/awesome-catalunya/blob/main/MAINTENANCE.md).
 
 --8<-- "README.md:lista"
+
+## Apoya este proyecto
+
+Awesome Catalunya es gratuita y la mantiene una sola persona. Las ofertas de alojamiento, CashPilot y las formas de apoyo directo están en [Apoya este proyecto](support.md).
