@@ -19,6 +19,7 @@ requirements-docs.txt
 """
 nav = [
   { "Awesome Catalunya" = "index.md" },
+  { "Apoya este proyecto" = "support.md" },
 ]
 
 [project.validation]
