@@ -10,7 +10,7 @@ Awesome Catalunya es una lista gratuita y de código abierto, y la mantiene una 
 - **20 $ de crédito** en [Railway](https://railway.com?referralCode=QfZlHJ) al pasar a un plan de pago, para desplegar proyectos Git y Docker.
 - **Hasta 10 GB gratuitos** en [pCloud](https://partner.pcloud.com/r/159820) (2 GB al registrarte; el resto se desbloquea completando unos pasos): almacenamiento en la nube cifrado.
 
-Todos los descuentos, códigos y enlaces de apoyo de los proyectos de GeiserX están en [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+Más descuentos, códigos y enlaces de apoyo de los proyectos de GeiserX en [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
 ## CashPilot
 
