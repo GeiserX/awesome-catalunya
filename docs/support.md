@@ -6,9 +6,9 @@ Awesome Catalunya es una lista gratuita y de código abierto, y la mantiene una 
 
 **Publicidad.** Los siguientes enlaces de alojamiento y almacenamiento son enlaces de afiliación o referidos. Si te registras a través de ellos, el autor puede recibir una comisión y en varios casos obtienes un descuento o crédito inicial.
 
-- **20 % de descuento en tu primer plan** (código `ZETQINFOOMAB`) en [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): un VPS Linux preparado para Docker.
-- **20 $ de crédito inicial** en [Railway](https://railway.com?referralCode=QfZlHJ) para desplegar proyectos Git y Docker.
-- **10 GB gratuitos iniciales** en [pCloud](https://partner.pcloud.com/r/159820): almacenamiento en la nube cifrado.
+- **Hasta un 20 % de descuento** (código `ZETQINFOOMAB`) en [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB), en suscripciones VPS de 12 meses o más: un VPS Linux preparado para Docker.
+- **20 $ de crédito** en [Railway](https://railway.com?referralCode=QfZlHJ) al pasar a un plan de pago, para desplegar proyectos Git y Docker.
+- **Hasta 10 GB gratuitos** en [pCloud](https://partner.pcloud.com/r/159820) (2 GB al registrarte; el resto se desbloquea completando unos pasos): almacenamiento en la nube cifrado.
 
 Todos los descuentos, códigos y enlaces de apoyo de los proyectos de GeiserX están en [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
