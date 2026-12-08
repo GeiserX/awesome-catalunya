@@ -58,6 +58,6 @@ hide:
 
 --8<-- "README.md:lista"
 
-## Apoya este proyecto
+## Herramientas y descuentos útiles
 
-Awesome Catalunya es gratuita y la mantiene una sola persona. Las ofertas de alojamiento, CashPilot y las formas de apoyo directo están en [Apoya este proyecto](support.md).
+¿Buscas un VPS o una plataforma para desplegar tus propios proyectos? Mira [Herramientas y descuentos](tools.md).
