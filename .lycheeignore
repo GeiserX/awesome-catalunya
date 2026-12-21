@@ -10,3 +10,10 @@ https://github.com/.*/stargazers
 # Movidos aquí desde los --exclude del antiguo trabajo links de main.yml, para
 # que las dos comprobaciones de enlaces se salten los mismos hosts.
 img\.shields\.io
+
+# Webs que funcionan desde España pero agotan el tiempo desde los runners de
+# GitHub (comprobado el 2026-12-21: responden 200 desde aquí y dan TIMEOUT en CI).
+https://projecteaina.cat/
+https://www.softcatala.org/
+https://www.upc.edu/
+https://www.calafell.cat/
